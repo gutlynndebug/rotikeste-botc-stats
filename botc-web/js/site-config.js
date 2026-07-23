@@ -12,15 +12,15 @@ const SITE_CONFIG = {
     // Get these from: Supabase Dashboard > Settings > API
     // Leave as-is to use demo mode with sample data.
 
-    supabaseUrl: 'YOUR_SUPABASE_URL',           // e.g., 'https://abcdefgh.supabase.co'
-    supabaseAnonKey: 'YOUR_SUPABASE_ANON_KEY',   // The "anon public" key
+    supabaseUrl: 'https://zevbpmyvhpeyhmipwhhc.supabase.co',           // e.g., 'https://abcdefgh.supabase.co'
+    supabaseAnonKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InpldmJwbXl2aHBleWhtaXB3aGhjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODQ4MTkzMzAsImV4cCI6MjEwMDM5NTMzMH0.x1-WYwLmWG-ODXWAqWeOt0X4Qg4gjZfkeHq42Ov7QagY',   // The "anon public" key
 
     // ==========================================
     // OPTIONAL: Customize Your Site
     // ==========================================
 
     // Community name shown in the header
-    communityName: 'Blood on the Clocktower',
+    communityName: 'Rotikeste botc stats',
 
     // Minimum games a player needs to appear on the leaderboard
     minGamesForLeaderboard: 1,
